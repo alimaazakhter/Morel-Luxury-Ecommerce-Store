@@ -9,7 +9,7 @@
 
 MØREL is a production-grade, luxury e-commerce web application and business intelligence platform built using modern Web technologies including **React 18, TypeScript, Vite 6, Tailwind CSS v4, and Motion**. It delivers a high-end editorial shopping experience for customers alongside a password-protected analytics dashboard for store management.
 
----
+-------
 
 ## 🛠️ Tech Stack & Architectural Decisions
 
@@ -21,9 +21,9 @@ MØREL is a production-grade, luxury e-commerce web application and business int
 | **Styling Engine** | **Tailwind CSS v4** | Custom theme variables (`theme.css`), dark mode tokens, glassmorphism UI, and responsive grid layouts. |
 | **Routing** | **React Router v7** | Client-side Single Page Application (SPA) routing with real-time URL search parameters synchronization (`useSearchParams`). |
 | **Animation Engine** | **Motion (v12)** | Hardware-accelerated animations for route page transitions (`PageTransition`), hover elevation, and interactive 3D card flips. |
-| **Data Visualization** | **Recharts** | Renders interactive, SVG-based Area Charts and Donut Pie Charts inside the Admin Portal. |
+| **Data Visualization** | **Recharts** | Renders interactive, SVG-based Area Charts and Donut Pie Charts inside the Admin Portal. | 
 
----
+-------
 
 ## 🛍️ Customer Storefront & UX Engineering
 
